@@ -1,0 +1,72 @@
+/* Secondary sections and narrow layouts. Preserve the native controls and focus order. */
+html[data-wex] .gl-home :is(.px-para,.px-beg,.px-zar),
+html[data-wex] .gl-home .eg-calc>div>div:first-child:before,
+html[data-wex] .gl-home .eg-calc>div>div:first-child:after,
+html[data-wex] .gl-home .eg .wrap:before,
+html[data-wex] .gl-home .eg .wrap:after,
+html[data-wex] .gl-home .eg .wrap>div:first-child:before,
+html[data-wex] .gl-home .eg .wrap>div:first-child:after{display:none!important}
+html[data-wex] .gl-home .hw-ctl{margin-top:32px!important}
+html[data-wex] .gl-home .faq{padding-bottom:clamp(38px,6vw,92px)!important}
+html[data-wex] .gl-home .eg .wrap{grid-template-columns:minmax(0,1fr) minmax(0,.92fr)!important;gap:clamp(32px,7vw,118px)!important;align-items:center!important}
+html[data-wex] .gl-home .eg .eg-calc{grid-area:1/2!important;min-width:0!important;margin:0!important}
+html[data-wex] .gl-home .eg-calc [class$="_big"]{font-size:clamp(37px,4vw,48px)!important}
+html[data-wex] .gl-home .hw{counter-reset:walk}
+html[data-wex] .gl-home .hw-n{counter-increment:walk;cursor:pointer}
+html[data-wex] .gl-home .hw-n:is(:hover,.on){border-color:var(--wx-accent)!important;background-color:var(--wx-surface)!important}
+html[data-wex] .gl-home .hw-n::before,
+html[data-wex] .gl-home .qa button::before{
+ display:grid!important;align-content:center;justify-content:center;
+ color:var(--wx-accent)!important;background:none!important;opacity:1!important;
+ font:700 16px/1 var(--wx-font)!important;letter-spacing:-.045em!important;
+ animation:none!important;rotate:none!important;transform:none!important
+}
+html[data-wex] .gl-home .hw-n::before{content:"[" counter(walk,decimal-leading-zero) "]"!important}
+html[data-wex] .gl-home #qas{counter-reset:answers}
+html[data-wex] .gl-home .qa{counter-increment:answers}
+html[data-wex] .gl-home .qa button::before{content:"[" counter(answers,decimal-leading-zero) "]"!important}
+html[data-wex=poly] .gl-home .hw-n::before,
+html[data-wex=poly] .gl-home .qa button::before{
+ background:var(--wx-facet),var(--wx-surface)!important;color:var(--wx-text)!important;
+ clip-path:polygon(42% 0,96% 18%,100% 78%,54% 100%,0% 75%,0% 24%)!important
+}
+html[data-wex=poly] .gl-home .hw-n::before{content:counter(walk,decimal-leading-zero)!important}
+html[data-wex=poly] .gl-home .qa button::before{content:counter(answers,decimal-leading-zero)!important}
+html[data-wex=poly] .gl-home :is(.hw-n.on,.qa.on button)::before{background:var(--wx-facet),var(--wx-accent)!important;color:var(--wx-on)!important}
+html[data-wex] .gl-home .feed .g>.pred{background:var(--wx-facet),var(--wx-accent)!important;clip-path:polygon(50% 0%,100% 30%,100% 77%,50% 100%,0% 75%,0% 24%)}
+html[data-wex=ascii] .gl-home .feed .g>.pred{clip-path:none;background:none!important;width:1.5em!important;color:var(--wx-accent);font:700 14px/22px var(--wx-font)}
+html[data-wex=ascii] .gl-home .feed .g>.pred::after{content:"[+]"}
+html[data-wex] .gl-home .feed :is(.ph,.sl,.wk>li,.wk>div,.ri,.avr,.gs .g,.px-ryad img){border-radius:0!important}
+html[data-wex=poly] .gl-home .feed :is(.ph,.ri,.avr,.gs .g,.px-ryad img){clip-path:var(--wx-cut)!important}
+html[data-wex] .gl-home .feed :is(.wk>li,.wk>div,.ri,.gs .g){background-color:var(--wx-surface)!important}
+html[data-wex] :is(.gl-home .stage,.nv,.bb,.nv-more,.gl-home .revs,.gl-home .eg,.gl-home .paper,.gl.lf,.wex-full) svg>path[opacity="0.2"]{opacity:.18!important}
+html[data-wex] .nv-b>.wm{flex-shrink:0}
+html[data-wex=ascii] .nv-b>.wm:before{
+ content:"#   #  ###  #  #\A# # #  #     ## \A# # #  ###   ## \A# # #  #    #  #\A # #   ###  #  #"!important;
+ font:900 10px/.7 Consolas,monospace!important;letter-spacing:-.35px!important;
+ white-space:pre!important;display:block!important
+}
+@media(max-width:899px){
+ html[data-wex] .gl-home .eg .wrap{grid-template-columns:minmax(0,1fr)!important;gap:26px!important}
+ html[data-wex] .gl-home .eg .eg-calc{grid-area:2/1!important}
+ html[data-wex] .gl-home .hw-ctl{margin-top:22px!important}
+}
+@media(max-width:680px){
+ html[data-wex=ascii] .nv-b>.wm:before{font-size:8px!important;line-height:.76!important}
+ html[data-wex] .gl-home .hw-n::before,html[data-wex] .gl-home .qa button::before{font-size:13px!important}
+ html[data-wex] .gl-home .hw-n .hw-v{font-size:clamp(20px,6vw,27px)!important}
+ html[data-wex] .gl-home .qa{padding-inline:11px!important}
+ html[data-wex] .gl-home .qa button{column-gap:11px!important}
+ html[data-wex] .gl-home .qa .an p{padding-inline:47px 0!important}
+ html[data-wex] .wex-full [class$="_dni"] button small{font-size:clamp(9px,2.35vw,12px)!important;letter-spacing:-.035em!important}
+}
+@media(max-width:390px){
+ html[data-wex] .gl-home .stage .rail{gap:6px!important}
+ html[data-wex] .gl-home .stage .rail .ra{padding-inline:7px!important;gap:6px!important;min-width:0!important;font-size:13px!important}
+ html[data-wex] .gl-home .stage .rail .ra.lk{width:42px!important;flex:0 0 42px!important;padding:0!important}
+ html[data-wex] .gl-home .stage .rail .ra .avr{width:26px!important;height:26px!important}
+ html[data-wex] .gl-home .qa .an p{padding-inline:0!important}
+ html[data-wex] .gl-home .hw-n .hw-s{font-size:12px!important}
+ html[data-wex] .gl-home .hw-n{column-gap:9px!important}
+}
+

@@ -1,0 +1,10 @@
+review/
+preview/
+node_modules/
+audio/
+.wex-preview.pid
+*.zip
+*.log
+*.tmp
+.env*
+

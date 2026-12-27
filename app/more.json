@@ -1,0 +1,562 @@
+[
+  {
+    "slug": "vika",
+    "name": "Вика",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Fvika%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/vika/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Сегодня с 21:00",
+    "whenFull": "Сегодня с 21:00",
+    "priceFromCents": 880,
+    "priceFrom": "8,80 €",
+    "rating": "4,8",
+    "reviews": 15,
+    "tagline": "ночью ранкед, днём сплю",
+    "about": "мейню джетт и рейну. в ранкеде собранная, в анрейте дурачусь. ночью самый кайф играть, днём сплю",
+    "chips": [
+      {
+        "icon": "valorant",
+        "label": "Valorant",
+        "sub": "Ascendant 2"
+      },
+      {
+        "icon": "film",
+        "label": "Кино",
+        "sub": null
+      }
+    ],
+    "prices": [
+      {
+        "title": "Valorant вдвоём",
+        "price": "12,10 €",
+        "icon": "valorant"
+      },
+      {
+        "title": "Посмотреть фильм",
+        "price": "8,80 €",
+        "icon": "film"
+      }
+    ],
+    "sessions": 38,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Fvika%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "ar***94",
+        "when": "6 декабря",
+        "body": "Умеет слушать. После разговора стало как-то легче.",
+        "rating": 5
+      },
+      {
+        "author": "va***95",
+        "when": "4 декабря",
+        "body": "Смешная, болтали до ночи.",
+        "rating": 5
+      },
+      {
+        "author": "ka***97",
+        "when": "3 декабря",
+        "body": "Рекомендую",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": "/storage/v1/object/public/media-public/anketa/vika/voice.wav",
+    "voiceSec": 9,
+    "track": null,
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "ira",
+    "name": "Ира",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Fira%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/ira/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Сегодня с 22:00",
+    "whenFull": "Сегодня с 22:00",
+    "priceFromCents": 990,
+    "priceFrom": "9,90 €",
+    "rating": "4,9",
+    "reviews": 13,
+    "tagline": "говорю тихо и медленно",
+    "about": "спокойный голос, говорю медленно. помогаю уснуть или просто поговорить, когда тяжело",
+    "chips": [
+      {
+        "icon": "anime",
+        "label": "Кино",
+        "sub": null
+      }
+    ],
+    "prices": [
+      {
+        "title": "Аниме вместе",
+        "price": "9,90 €",
+        "icon": "anime"
+      }
+    ],
+    "sessions": 45,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Fira%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "ol***90",
+        "when": "28 ноября",
+        "body": "Поговорили обо всём, час пролетел незаметно.",
+        "rating": 5
+      },
+      {
+        "author": "st***79",
+        "when": "26 ноября",
+        "body": "Посоветовала пару альбомов, слушаю уже второй день.",
+        "rating": 5
+      },
+      {
+        "author": "le***41",
+        "when": "25 ноября",
+        "body": "10/10",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": "/storage/v1/object/public/media-public/anketa/ira/voice.wav",
+    "voiceSec": 13,
+    "track": {
+      "url": "/storage/v1/object/public/media-public/anketa/ira/track.mp3",
+      "title": "Дождь за окном",
+      "ms": 44225
+    },
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "olya",
+    "name": "Оля",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Folya%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/olya/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Сегодня с 22:00",
+    "whenFull": "Сегодня с 22:00",
+    "priceFromCents": 770,
+    "priceFrom": "7,70 €",
+    "rating": "4,6",
+    "reviews": 10,
+    "tagline": "ромкомы, плед и разговоры до утра",
+    "about": "смотрю ромкомы и плачу на каждом втором. можем просто поговорить, если не спится. слушаю внимательно",
+    "chips": [
+      {
+        "icon": "anime",
+        "label": "Кино",
+        "sub": null
+      }
+    ],
+    "prices": [
+      {
+        "title": "Аниме вместе",
+        "price": "7,70 €",
+        "icon": "anime"
+      }
+    ],
+    "sessions": 23,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Folya%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "va***74",
+        "when": "6 декабря",
+        "body": "Почти весь час молчала, только по делу. Не моё.",
+        "rating": 2
+      },
+      {
+        "author": "ar***14",
+        "when": "4 декабря",
+        "body": "Досмотрели сезон, следующий буду смотреть только с ней.",
+        "rating": 5
+      },
+      {
+        "author": "va***89",
+        "when": "4 декабря",
+        "body": "проболтали до утра, очень приятная",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": "/storage/v1/object/public/media-public/anketa/olya/voice.wav",
+    "voiceSec": 10,
+    "track": {
+      "url": "/storage/v1/object/public/media-public/anketa/olya/track.mp3",
+      "title": "Тёплый вечер",
+      "ms": 40229
+    },
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "lena",
+    "name": "Лена",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Flena%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/lena/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Завтра с 17:00",
+    "whenFull": "Завтра с 17:00",
+    "priceFromCents": 660,
+    "priceFrom": "6,60 €",
+    "rating": "4,9",
+    "reviews": 12,
+    "tagline": "играю, чтобы было приятно, а не нервно",
+    "about": "кидаю флешки и смоки, держу точку. играю, чтобы было приятно, а не нервно. в майнкрафте копаю шахты",
+    "chips": [
+      {
+        "icon": "minecraft",
+        "label": "Minecraft",
+        "sub": "выживание"
+      },
+      {
+        "icon": "cs2",
+        "label": "Counter-Strike 2",
+        "sub": "Premier 11k"
+      }
+    ],
+    "prices": [
+      {
+        "title": "Minecraft вместе",
+        "price": "6,60 €",
+        "icon": "minecraft"
+      },
+      {
+        "title": "CS2 вместе",
+        "price": "8,80 €",
+        "icon": "cs2"
+      }
+    ],
+    "sessions": 37,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Flena%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "gl***98",
+        "when": "6 декабря",
+        "body": "норм, весело. голос приятный",
+        "rating": 5
+      },
+      {
+        "author": "pa***37",
+        "when": "6 декабря",
+        "body": "Очень тёплый разговор, спасибо ❤️",
+        "rating": 5
+      },
+      {
+        "author": "ty***61",
+        "when": "5 декабря",
+        "body": "Поговорили обо всём, час пролетел незаметно.",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": null,
+    "voiceSec": 0,
+    "track": null,
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "alina",
+    "name": "Алина",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Falina%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/alina/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Завтра с 18:00",
+    "whenFull": "Завтра с 18:00",
+    "priceFromCents": 880,
+    "priceFrom": "8,80 €",
+    "rating": "4,9",
+    "reviews": 11,
+    "tagline": "коллы даю спокойно, тильт лечим в дм",
+    "about": "играю ак-47 и иногда снайпера. на тиммейтов не ору, коллы даю спокойно. если тильтанёшь — переключимся на дм и посмеёмся",
+    "chips": [
+      {
+        "icon": "cs2",
+        "label": "Counter-Strike 2",
+        "sub": "Faceit 7"
+      },
+      {
+        "icon": "film",
+        "label": "Кино",
+        "sub": null
+      }
+    ],
+    "prices": [
+      {
+        "title": "CS2 вместе",
+        "price": "11,00 €",
+        "icon": "cs2"
+      },
+      {
+        "title": "Посмотреть фильм",
+        "price": "8,80 €",
+        "icon": "film"
+      }
+    ],
+    "sessions": 28,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Falina%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "va***74",
+        "when": "6 декабря",
+        "body": "Вообще не токсичная, шутит в тему. Возьму ещё.",
+        "rating": 5
+      },
+      {
+        "author": "yu***49",
+        "when": "6 декабря",
+        "body": "Досмотрели сезон, следующий буду смотреть только с ней.",
+        "rating": 5
+      },
+      {
+        "author": "dm***10",
+        "when": "5 декабря",
+        "body": "Уютный вечер, фильм выбрали за пять минут.",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": "/storage/v1/object/public/media-public/anketa/alina/voice.wav",
+    "voiceSec": 9,
+    "track": null,
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "khristina",
+    "name": "Христина",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Fkhristina%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/khristina/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Завтра с 21:00",
+    "whenFull": "Завтра с 21:00",
+    "priceFromCents": 880,
+    "priceFrom": "8,80 €",
+    "rating": "4,8",
+    "reviews": 11,
+    "tagline": "awp, мид, в эфире тихо",
+    "about": "awp, держу мид. в эфире тихо, говорю только по делу. после игры могу и поболтать",
+    "chips": [
+      {
+        "icon": "valorant",
+        "label": "Valorant",
+        "sub": "Ascendant 1"
+      },
+      {
+        "icon": "cs2",
+        "label": "Counter-Strike 2",
+        "sub": "Faceit 8"
+      },
+      {
+        "icon": "film",
+        "label": "Кино",
+        "sub": null
+      }
+    ],
+    "prices": [
+      {
+        "title": "Valorant вдвоём",
+        "price": "11,00 €",
+        "icon": "valorant"
+      },
+      {
+        "title": "CS2 вместе",
+        "price": "12,10 €",
+        "icon": "cs2"
+      },
+      {
+        "title": "Посмотреть фильм",
+        "price": "8,80 €",
+        "icon": "film"
+      }
+    ],
+    "sessions": 25,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Fkhristina%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "dm***62",
+        "when": "29 ноября",
+        "body": "Хорошо посидели, но связь пару раз подлагивала.",
+        "rating": 4
+      },
+      {
+        "author": "il***41",
+        "when": "27 ноября",
+        "body": "Всё супер!",
+        "rating": 5
+      },
+      {
+        "author": "ev***74",
+        "when": "27 ноября",
+        "body": "Пришла минута в минуту, микрофон чистый.",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": null,
+    "voiceSec": 0,
+    "track": null,
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "alisa",
+    "name": "Алиса",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Falisa%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/alisa/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Завтра с 14:00",
+    "whenFull": "Завтра с 14:00",
+    "priceFromCents": 660,
+    "priceFrom": "6,60 €",
+    "rating": "5,0",
+    "reviews": 2,
+    "tagline": "смеюсь громко, предупреждаю заранее",
+    "about": "роблокс с детства, знаю все секреты адопт ми. в майнкрафте люблю бедварс. смеюсь громко",
+    "chips": [
+      {
+        "icon": "minecraft",
+        "label": "Minecraft",
+        "sub": "мини-игры"
+      },
+      {
+        "icon": "roblox",
+        "label": "Roblox",
+        "sub": "адопт ми и обби"
+      }
+    ],
+    "prices": [
+      {
+        "title": "Minecraft вместе",
+        "price": "6,60 €",
+        "icon": "minecraft"
+      },
+      {
+        "title": "Roblox вместе",
+        "price": "6,60 €",
+        "icon": "roblox"
+      }
+    ],
+    "sessions": 8,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Falisa%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "ro***64",
+        "when": "6 декабря",
+        "body": "Держит темп, без пауз и залипаний.",
+        "rating": 5
+      },
+      {
+        "author": "ko***19",
+        "when": "4 декабря",
+        "body": "очень уютно играть, будто с подругой сидишь",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": null,
+    "voiceSec": 0,
+    "track": null,
+    "fav": false,
+    "week": null
+  },
+  {
+    "slug": "tanya",
+    "name": "Таня",
+    "verified": true,
+    "face": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Ftanya%2F1.jpg&w=256&q=75",
+    "photos": [
+      "/storage/v1/object/public/media-public/anketa/tanya/1.jpg"
+    ],
+    "online": false,
+    "busy": false,
+    "when": "Завтра с 19:00",
+    "whenFull": "Завтра с 19:00",
+    "priceFromCents": 770,
+    "priceFrom": "7,70 €",
+    "rating": "4,5",
+    "reviews": 4,
+    "tagline": "фармлю спокойно, не паникую",
+    "about": "керри, антимаг и медуза. фармлю спокойно, не паникую. новичков беру, объясняю без нервов",
+    "chips": [
+      {
+        "icon": "dota2",
+        "label": "Dota 2",
+        "sub": "3,6k MMR"
+      },
+      {
+        "icon": "anime",
+        "label": "Кино",
+        "sub": null
+      }
+    ],
+    "prices": [
+      {
+        "title": "Dota 2 в пати",
+        "price": "11,00 €",
+        "icon": "dota2"
+      },
+      {
+        "title": "Аниме вместе",
+        "price": "7,70 €",
+        "icon": "anime"
+      }
+    ],
+    "sessions": 15,
+    "respond": null,
+    "bg": "/_next/image?url=%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia-public%2Fanketa%2Ftanya%2F1.jpg&w=64&q=60",
+    "revs": [
+      {
+        "author": "mx***39",
+        "when": "1 декабря",
+        "body": "сыграли четыре игры, три выиграли, кайф",
+        "rating": 5
+      },
+      {
+        "author": "ol***94",
+        "when": "1 декабря",
+        "body": "Всё хорошо, но начали минут на десять позже.",
+        "rating": 4
+      },
+      {
+        "author": "ni***52",
+        "when": "26 ноября",
+        "body": "Очень тёплый разговор, спасибо ❤️",
+        "rating": 5
+      }
+    ],
+    "voiceUrl": "/storage/v1/object/public/media-public/anketa/tanya/voice.wav",
+    "voiceSec": 9,
+    "track": null,
+    "fav": false,
+    "week": null
+  }
+]
